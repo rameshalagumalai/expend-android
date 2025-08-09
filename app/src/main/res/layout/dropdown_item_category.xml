@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="10dp">
+
+    <View
+        android:layout_width="15dp"
+        android:layout_height="15dp"
+        android:background="@drawable/rounded_rectangle"
+        android:id="@+id/dropdown_category_color"
+        android:layout_centerVertical="true"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Regular"
+        android:textSize="16sp"
+        android:layout_centerVertical="true"
+        android:id="@+id/dropdown_category"
+        android:layout_marginStart="5dp"
+        android:layout_toEndOf="@id/dropdown_category_color" />
+
+</RelativeLayout>
